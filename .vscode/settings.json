@@ -1,0 +1,18 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\ESP32-and-VSCode\\v5.5.3\\esp-idf",
+  "idf.toolsPathWin": "c:\\ESP32-and-VSCode\\tools",
+"idf.pythonInstallPath": "c:\\ESP32-and-VSCode\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+"idf.currentSetup": "c:\\ESP32-and-VSCode\\v5.5.3\\esp-idf",
+"idf.flashType": "JTAG",
+"idf.portWin": "COM6",
+"idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+],
+"idf.customExtraVars": {
+    "IDF_CCACHE_ENABLE": "1",
+    "OPENOCD_SCRIPTS": "c:\\Users\\hzenk\\esp\\frameworks\\esp-idf-v5.5.2\\tools\\tools\\openocd-esp32\\v0.12.0-esp32-20250707\\openocd-esp32\\share\\openocd\\scripts",
+    "ESP_ROM_ELF_DIR": "c: \\Users\\hzenk\\esp\\frameworks\\esp-idf-v5.5.2\\tools\\tools\\esp-rom-elfs\\20241011\\",
+    "IDF_TARGET": "esp32"
+}
+}
